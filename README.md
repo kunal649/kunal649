@@ -1,25 +1,23 @@
-Backend and systems engineer. 
+Software Engineer - SDK & Devtools
 
 <img src="./assets/pc.jpg" height= 500 width="100%" alt="."/>
 
 <br/>
 
-Intern @Indiabulls Securities - building an error-tracking SDK in TypeScript from scratch for their trading platform. 
+Ex-SDK Intern @Indiabulls Securities - built an error-tracking telemetry SDK in TypeScript from scratch for SEBI registered trading platform. 
 
-Open source: <br/>
-- credited in the [Tiled v1.12.1 release](https://github.com/mapeditor/tiled/releases/tag/v1.12.1).
-- 4 merged PRs in [mapeditor/tiled](https://github.com/mapeditor/tiled), ([#4434](https://github.com/mapeditor/tiled/pull/4434), [#4426](https://github.com/mapeditor/tiled/pull/4426), [#4409](https://github.com/mapeditor/tiled/pull/4409), 
-[#4397](https://github.com/mapeditor/tiled/pull/4397)), 
+**Open source** <br/>
 
-- credited in the [Sentry javascript SDK v11.8.0 release](https://github.com/getsentry/sentry-javascript/releases/tag/11.8.0)
+Sentry
+- 4 merged PRs in [sentry-javascript](https://github.com/getsentry/sentry-javascript) - ([#26201](https://github.com/getsentry/sentry-javascript/pull/26201), [#25784](https://github.com/getsentry/sentry-javascript/pull/25784), [#25555](https://github.com/getsentry/sentry-javascript/pull/25555), [#25246](https://github.com/getsentry/sentry-javascript/pull/25246))
+- Credited in the sentry-javascript sdk [v11.8.0 release](https://github.com/getsentry/sentry-javascript/releases/tag/11.8.0) & [v11.10.0 release](https://github.com/getsentry/sentry-javascript/releases/tag/11.10.0)
 
-- PR merged in [sentry-sdk @core package](https://github.com/getsentry/sentry-javascript/tree/develop/packages/core), [#25246](https://github.com/getsentry/sentry-javascript/pull/25246)
+Tiled
+- 4 merged PRs in [mapeditor/tiled](https://github.com/mapeditor/tiled) - ([#4434](https://github.com/mapeditor/tiled/pull/4434), [#4426](https://github.com/mapeditor/tiled/pull/4426), [#4409](https://github.com/mapeditor/tiled/pull/4409), 
+[#4397](https://github.com/mapeditor/tiled/pull/4397))
+- Credited in the Tiled [v1.12.0 release](https://github.com/mapeditor/tiled/releases#release-v1.12.0), [v1.12.1 release](https://github.com/mapeditor/tiled/releases/tag/v1.12.1). 
+ 
 
-- open discussion in [get-sentry/sentry-javascript](https://github.com/getsentry/sentry-javascript) - [createReduxEnhancer: how to capture rejected createAsyncThunk actions](https://github.com/getsentry/sentry-javascript/discussions/24852)
-
-<!-- Add after your first Sentry PR is open:
-Open source: contributing to [getsentry/sentry-javascript](https://github.com/getsentry/sentry-javascript) - [#PR_NUMBER](https://github.com/getsentry/sentry-javascript/pull/PR_NUMBER)
--->
 
 <br/>
 
@@ -40,7 +38,7 @@ Open source: contributing to [getsentry/sentry-javascript](https://github.com/ge
 
 <br/>
 
-Open to internships - [kunalv672005@gmail.com](mailto:kunalv672005@gmail.com)
+Final-year undergrad (2027) - open to roles - [kunalv672005@gmail.com](mailto:kunalv672005@gmail.com)
 
 <br/>
 
