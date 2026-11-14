@@ -12,7 +12,7 @@ Sentry
 - 4 merged PRs in [sentry-javascript](https://github.com/getsentry/sentry-javascript) - ([#26201](https://github.com/getsentry/sentry-javascript/pull/26201), [#25784](https://github.com/getsentry/sentry-javascript/pull/25784), [#25555](https://github.com/getsentry/sentry-javascript/pull/25555), [#25246](https://github.com/getsentry/sentry-javascript/pull/25246))
 - Credited in the sentry-javascript sdk [v11.8.0 release](https://github.com/getsentry/sentry-javascript/releases/tag/11.8.0) & [v11.10.0 release](https://github.com/getsentry/sentry-javascript/releases/tag/11.10.0)
 
-Tiled
+Tiled (C++)
 - 4 merged PRs in [mapeditor/tiled](https://github.com/mapeditor/tiled) - ([#4434](https://github.com/mapeditor/tiled/pull/4434), [#4426](https://github.com/mapeditor/tiled/pull/4426), [#4409](https://github.com/mapeditor/tiled/pull/4409), 
 [#4397](https://github.com/mapeditor/tiled/pull/4397))
 - Credited in the Tiled [v1.12.0 release](https://github.com/mapeditor/tiled/releases#release-v1.12.0), [v1.12.1 release](https://github.com/mapeditor/tiled/releases/tag/v1.12.1). 
